@@ -1,0 +1,157 @@
+[data-template='atelier'] {
+    --background: oklch(0.98 0.008 85);
+    --foreground: oklch(0.22 0.025 70);
+    --card: oklch(1 0 0);
+    --card-foreground: oklch(0.22 0.025 70);
+    --popover: oklch(1 0 0);
+    --popover-foreground: oklch(0.22 0.025 70);
+    --primary: oklch(0.32 0.035 70);
+    --primary-foreground: oklch(0.99 0 0);
+    --secondary: oklch(0.93 0.02 75);
+    --secondary-foreground: oklch(0.22 0.025 70);
+    --muted: oklch(0.94 0.012 85);
+    --muted-foreground: oklch(0.45 0.02 70);
+    --accent: oklch(0.9 0.04 70);
+    --accent-foreground: oklch(0.22 0.025 70);
+    --destructive: oklch(0.5 0.2 25);
+    --destructive-foreground: oklch(1 0 0);
+    --border: oklch(0.84 0.02 70);
+    --input: oklch(0.8 0.02 70);
+    --ring: oklch(0.32 0.035 70);
+    --chart-1: oklch(0.845 0.143 164.978);
+    --chart-2: oklch(0.696 0.17 162.48);
+    --chart-3: oklch(0.596 0.145 163.225);
+    --chart-4: oklch(0.508 0.118 165.612);
+    --chart-5: oklch(0.432 0.095 166.913);
+    --radius: 0.375rem;
+    --sidebar: oklch(0.94 0.012 85);
+    --sidebar-foreground: oklch(0.22 0.025 70);
+    --sidebar-primary: oklch(0.32 0.035 70);
+    --sidebar-primary-foreground: oklch(0.99 0 0);
+    --sidebar-accent: oklch(0.9 0.04 70);
+    --sidebar-accent-foreground: oklch(0.22 0.025 70);
+    --sidebar-border: oklch(0.84 0.02 70);
+    --sidebar-ring: oklch(0.32 0.035 70);
+    --font-sans: 'Inter Variable', sans-serif;
+    --font-heading: Georgia, serif;
+}
+
+[data-template='atelier'].dark,
+[data-template='atelier'] .dark {
+    --background: oklch(0.17 0.01 70);
+    --foreground: oklch(0.95 0.015 85);
+    --card: oklch(0.22 0.015 70);
+    --card-foreground: oklch(0.95 0.015 85);
+    --popover: oklch(0.22 0.015 70);
+    --popover-foreground: oklch(0.95 0.015 85);
+    --primary: oklch(0.9 0.025 85);
+    --primary-foreground: oklch(0.19 0.02 70);
+    --secondary: oklch(0.27 0.02 70);
+    --secondary-foreground: oklch(0.95 0.015 85);
+    --muted: oklch(0.25 0.01 70);
+    --muted-foreground: oklch(0.78 0.015 85);
+    --accent: oklch(0.32 0.03 70);
+    --accent-foreground: oklch(0.95 0.015 85);
+    --destructive: oklch(0.75 0.16 25);
+    --destructive-foreground: oklch(0.16 0.02 250);
+    --border: oklch(0.36 0.02 70);
+    --input: oklch(0.4 0.02 70);
+    --ring: oklch(0.9 0.025 85);
+    --chart-1: oklch(0.845 0.143 164.978);
+    --chart-2: oklch(0.696 0.17 162.48);
+    --chart-3: oklch(0.596 0.145 163.225);
+    --chart-4: oklch(0.508 0.118 165.612);
+    --chart-5: oklch(0.432 0.095 166.913);
+    --radius: 0.375rem;
+    --sidebar: oklch(0.14 0.01 70);
+    --sidebar-foreground: oklch(0.95 0.015 85);
+    --sidebar-primary: oklch(0.9 0.025 85);
+    --sidebar-primary-foreground: oklch(0.19 0.02 70);
+    --sidebar-accent: oklch(0.32 0.03 70);
+    --sidebar-accent-foreground: oklch(0.95 0.015 85);
+    --sidebar-border: oklch(0.36 0.02 70);
+    --sidebar-ring: oklch(0.9 0.025 85);
+    --font-sans: 'Inter Variable', sans-serif;
+    --font-heading: Georgia, serif;
+}
+
+[data-template='atelier'] [data-slot='card'],
+[data-template='atelier'] [data-slot='stat-card'] {
+    --tw-shadow: 0 0 transparent;
+    border-width: 1px;
+    border-style: solid;
+    --card-spacing: 1rem;
+}
+[data-template='atelier'] [data-slot='button'] {
+    font-weight: 500;
+}
+[data-template='atelier'] [data-slot='app-header'] {
+    min-height: 3rem;
+}
+[data-template='atelier'] [data-slot='input'] {
+    box-shadow: none;
+}
+
+/* Atelier: rounded administrative canvas and a finance-led dashboard. */
+[data-template='atelier'] {
+    --template-sidebar-width: 14.75rem;
+    --template-sidebar-width-icon: 3.75rem;
+    --dashboard-radius: calc(var(--radius) * 3);
+    --dashboard-panel-padding: 22px;
+}
+[data-template='atelier'] body {
+    background: var(--accent);
+}
+[data-template='atelier'] .school-workspace-main {
+    background: var(--muted);
+}
+[data-template='atelier'] .school-workspace-header {
+    min-height: 82px;
+    border: 0;
+}
+[data-template='atelier'] .school-header-eyebrow {
+    display: none;
+}
+[data-template='atelier'] .school-header-location {
+    display: none;
+}
+[data-template='atelier'] .school-header-actions {
+    flex: 1;
+}
+[data-template='atelier'] .school-search-trigger {
+    margin-right: auto;
+    width: min(270px, 40vw);
+    background: var(--background);
+}
+[data-template='atelier'] .school-sidebar [data-slot='sidebar-menu-button'] {
+    border-radius: calc(var(--radius) * 4);
+}
+[data-template='atelier']
+    .school-sidebar
+    [data-slot='sidebar-menu-button'][data-active='true'] {
+    background: var(--sidebar-accent);
+    font-weight: 600;
+}
+[data-template='atelier'] .dashboard-heading h1 {
+    font-family: var(--font-sans);
+    font-size: 30px;
+    font-weight: 650;
+}
+[data-template='atelier'] .dashboard-panel h2 {
+    font-family: var(--font-sans);
+    font-size: 14px;
+}
+@media (max-width: 767px) {
+    [data-template='atelier'] .school-workspace-main {
+        border-radius: 0;
+    }
+    [data-template='atelier'] .school-workspace-header {
+        min-height: 62px;
+    }
+    [data-template='atelier'] .school-search-trigger {
+        width: 30px;
+    }
+    [data-template='atelier'] .dashboard-heading h1 {
+        font-size: 25px;
+    }
+}

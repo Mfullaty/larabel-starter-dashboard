@@ -1,0 +1,68 @@
+/* Olive Grove: icon rail, open chart workspace, and a quiet activity column. */
+[data-template='default'] {
+    --template-sidebar-width: 15.5rem;
+    --template-sidebar-width-icon: 4.5rem;
+    --dashboard-radius: calc(var(--radius) * 1.6);
+    --dashboard-panel-padding: 18px;
+}
+[data-template='default'] body {
+    background: var(--muted);
+}
+[data-template='default'] .school-workspace-header {
+    min-height: 82px;
+    border-bottom-color: transparent;
+}
+[data-template='default'] .school-header-eyebrow {
+    display: none;
+}
+[data-template='default'] .school-header-location nav {
+    font-size: 16px;
+    font-weight: 500;
+}
+[data-template='default'] .school-sidebar-brand {
+    padding: 20px 12px;
+}
+[data-template='default']
+    .school-sidebar
+    [data-slot='sidebar-menu-button'][data-active='true'] {
+    background: var(--primary);
+    color: var(--primary-foreground);
+}
+[data-template='default'] .dashboard-school-profile {
+    display: grid;
+    grid-template-columns: 40px 1fr;
+    gap: 10px 12px;
+    text-align: left;
+}
+[data-template='default'] .dashboard-school-crest {
+    grid-row: span 2;
+    width: 36px;
+    height: 36px;
+    margin: 0;
+    outline-offset: 3px;
+}
+[data-template='default'] .dashboard-school-crest svg {
+    width: 22px;
+    height: 22px;
+}
+[data-template='default'] .dashboard-school-profile > h2 {
+    margin: 0;
+    font-size: 12px;
+}
+[data-template='default'] .dashboard-school-profile > p {
+    margin: 0;
+    font-size: 8px;
+}
+[data-template='default'] .dashboard-school-profile > .dashboard-status {
+    grid-column: 1 / -1;
+    justify-self: start;
+}
+[data-template='default'] .dashboard-profile-stats {
+    grid-column: 1 / -1;
+    padding-top: 12px;
+}
+[data-template='default'] .dashboard-notices {
+    background: transparent;
+    border-color: transparent;
+    --tw-ring-shadow: 0 0 transparent;
+}
